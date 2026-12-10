@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Legendary Pentagram | Official Website</title>
+    <title>Only Survive (البقاء فحسب) | Official Website</title>
     <link rel="icon" type="image/png" href="images/favicon.png">
 
     <script type="application/ld+json">
@@ -11,11 +11,15 @@
       "@context": "http://schema.org",
       "@type": "TVSeries",
       "@id": "https://dino-movie-s.github.io/TheLegendaryPentagram/#TVSeries",
-      "name": "The Legendary Pentagram: Cretaceous Period",
-      "alternateName": "الخماسي الأسطوري: العصر الطباشيري",
+      "name": "Only Survive",
+      "alternateName": [
+        "البقاء فحسب",
+        "The Legendary Pentagram: Cretaceous Period",
+        "الخماسي الأسطوري: العصر الطباشيري"
+      ],
       "url": "https://dino-movie-s.github.io/TheLegendaryPentagram/",
       "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/The_Legendary_Pentagram_Cretaceous_Period_Carno_Official_Poster.jpg",
-      "description": "مسلسل رسوم متحركة مصري مستقل يروي صراعات البقاء في العصر الطباشيري، من تأليف وإخراج مالك محمد، وإنتاج Dino Movie Studios. يعتمد المسلسل على السرد البصري الملحمي.",
+      "description": "مسلسل رسوم متحركة مصري مستقل بعنوان البقاء فحسب (Only Survive)، يروي صراعات النجاة والبقاء في بيئة قاسية لا ترحم، من إبداع وإخراج مالك محمد وإنتاج Dino Movie Studios.",
       "startDate": "2025-12-26",
       "genre": ["Animation", "Adventure", "Paleontology"],
       "contentRating": "TV-PG-V",
@@ -55,15 +59,16 @@
         }
 
         .hero {
-            background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.6)), 
+            background: linear-gradient(rgba(0,0,0,0.15), rgba(0,0,0,0.7)), 
                         url('images/hero-bg.jpg') no-repeat center center/cover;
             height: 100vh;
             display: flex; align-items: center; justify-content: center; text-align: center;
         }
 
-        .content { display: flex; flex-direction: column; align-items: center; margin-top: -50px; }
+        .content { display: flex; flex-direction: column; align-items: center; margin-top: -50px; padding: 0 15px; }
         .main-logo { max-width: 850px; width: 85%; height: auto; filter: drop-shadow(0 0 20px rgba(255, 165, 0, 0.3)); }
-        .hero p { font-size: 1.2rem; letter-spacing: 4px; color: #ccc; margin: 5px 0 25px 0; text-transform: uppercase; font-weight: 300; }
+        .hero h1 { font-size: 3rem; letter-spacing: 5px; margin: 15px 0 5px 0; text-transform: uppercase; color: #fff; }
+        .hero p { font-size: 1.15rem; letter-spacing: 3px; color: #ccc; margin: 5px 0 25px 0; text-transform: uppercase; font-weight: 300; }
         
         .watch-now-container { display: flex; flex-direction: column; align-items: center; gap: 10px; }
         .watch-label { font-size: 0.8rem; letter-spacing: 3px; color: #fff; text-transform: uppercase; font-weight: bold; }
@@ -76,7 +81,7 @@
         .about-poster img { width: 100%; border: 1px solid #333; border-radius: 4px; box-shadow: 0 0 20px rgba(255, 140, 0, 0.1); }
         .about-info { flex: 2; min-width: 300px; }
         .about-info h2 { font-size: 2.5rem; color: #fff; border-left: 5px solid #ff8c00; padding-left: 20px; text-transform: uppercase; }
-        .about-info p { font-family: 'Roboto', sans-serif; font-size: 1.1rem; line-height: 1.7; color: #bbb; margin: 20px 0; }
+        .about-info p { font-family: 'Roboto', sans-serif; font-size: 1.1rem; line-height: 1.75; color: #bbb; margin: 20px 0; }
         
         .crew-info { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px; border-top: 1px solid #222; padding-top: 20px; }
         .crew-item h4 { color: #ff8c00; margin: 0; font-size: 0.8rem; text-transform: uppercase; }
@@ -89,11 +94,12 @@
 
         .factions { padding: 60px 5%; background: #000; }
         .factions h2 { text-align: center; font-size: 2.5rem; margin-bottom: 40px; color: #fff; text-transform: uppercase; }
-        .faction-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 15px; }
-        .faction-card { background: #0a0a0a; padding: 30px 10px; border: 1px solid #1a1a1a; border-bottom: 4px solid #ff8c00; transition: 0.4s; text-align: center; }
-        .faction-card:hover { transform: translateY(-10px); background: #111; border-color: #ff8c00; }
-        .faction-card h3 { margin: 0; color: #ff8c00; font-size: 1.6rem; text-transform: uppercase; }
-        .faction-card p { color: #666; font-size: 0.8rem; margin-top: 5px; text-transform: uppercase; }
+        .faction-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+        .faction-card { background: #0a0a0a; padding: 28px 16px; border: 1px solid #1a1a1a; border-bottom: 4px solid #ff8c00; transition: 0.4s; text-align: center; }
+        .faction-card:hover { transform: translateY(-8px); background: #111; border-color: #ff8c00; }
+        .faction-card h3 { margin: 0; color: #ff8c00; font-size: 1.5rem; text-transform: uppercase; }
+        .faction-card .role { color: #e5e5e5; font-size: 0.9rem; margin-top: 8px; font-weight: bold; }
+        .faction-card p { color: #888; font-family: 'Roboto', sans-serif; font-size: 0.88rem; margin-top: 8px; line-height: 1.5; }
 
         footer { padding: 40px; background: #000; text-align: center; border-top: 1px solid #111; }
         .footer-logo { font-size: 1.2rem; color: #e63946; font-weight: bold; letter-spacing: 3px; }
@@ -103,10 +109,11 @@
 <body>
     <section class="hero">
         <div class="content">
-            <img src="images/main-logo.png" alt="The Legendary Pentagram" class="main-logo">
-            <p>An Original Dino Movie Series</p>
+            <img src="images/main-logo.png" alt="Only Survive - البقاء فحسب" class="main-logo">
+            <h1>ONLY SURVIVE — البقاء فحسب</h1>
+            <p>Raw Survival. Unforgiving Wild. Only the Strong Endure.</p>
             <div class="watch-now-container">
-                <span class="watch-label">Watch Prologue Now On</span>
+                <span class="watch-label">Watch Now On</span>
                 <a href="https://www.youtube.com/watch?v=AVqXbV1wh64" target="_blank" class="youtube-btn">
                     <img src="images/youtube-logo.png" alt="YouTube">
                 </a>
@@ -115,12 +122,12 @@
     </section>
 
     <section class="about-section">
-        <div class="about-poster"><img src="images/poster.jpg" alt="Poster"></div>
+        <div class="about-poster"><img src="images/poster.jpg" alt="Only Survive Poster"></div>
         <div class="about-info">
-            <h2>Not All Hunters Walk Alone</h2>
-            <p>Five dinosaurs hatch in the heart of a brutal world that shows no mercy to the weak, to face the biggest and strongest dinosaurs of their time, and ascend the throne of power...</p>
+            <h2>Survival Is The Only Rule</h2>
+            <p>في عالم وحشي لا يرحم الضعفاء ولا يعترف بالشفقة، تتشابك غرائز النجاة مع قسوة الطبيعة. يتتبع مسلسل "البقاء فحسب" (Only Survive) صراع البقاء اليومي وسط مخاطر تتجدد في كل لحظة، حيث لا مكان للتردد وحده البقاء هو ما يحدد المصير.</p>
             <div class="crew-info">
-                <div class="crew-item"><h4>Director & Creator</h4><p>Malek Mohamed</p></div>
+                <div class="crew-item"><h4>Creator & Director</h4><p>Malek Mohamed</p></div>
                 <div class="crew-item"><h4>Writer</h4><p>Mohamed Eyad</p></div>
                 <div class="crew-item"><h4>Studio</h4><p>Dino Movie Studios</p></div>
             </div>
@@ -135,19 +142,34 @@
     </section>
 
     <section class="factions">
-        <h2>THE PENTAGRAM MEMBERS</h2>
+        <h2>KEY CHARACTERS</h2>
         <div class="faction-grid">
-            <div class="faction-card"><h3>ALOS</h3><p>Allosaurus</p></div>
-            <div class="faction-card"><h3>CARNO</h3><p>Carnotaurus</p></div>
-            <div class="faction-card"><h3>CERATO</h3><p>Ceratosaurus</p></div>
-            <div class="faction-card"><h3>BARY</h3><p>Baryonyx</p></div>
-            <div class="faction-card"><h3>MAGO</h3><p>Majungasaurus</p></div>
+            <div class="faction-card">
+                <h3>Bombo (بومبو)</h3>
+                <div class="role">Survival Presence</div>
+                <p>حضور لافت وسط دوامة البقاء اليومية، يواجه قسوة البيئة بطباع خاصة وتحديات مستمرة.</p>
+            </div>
+            <div class="faction-card">
+                <h3>Carno (كارنو)</h3>
+                <div class="role">Young & Mischievous</div>
+                <p>كارنو صغير وشقي؛ اندفاعه وحركته السريعة يضعانه في مواقف صعبة واختبارات حقيقية للنجاة.</p>
+            </div>
+            <div class="faction-card">
+                <h3>Titan Cerato (تيتان سيراتو)</h3>
+                <div class="role">Large & Brave</div>
+                <p>تيتان سيراتو كبير وشجاع؛ صلابة وحضور مهيب يقف في وجه المخاطر بثبات وجرأة.</p>
+            </div>
+            <div class="faction-card">
+                <h3>Dark Dino Rex (دارك دينو نيكس)</h3>
+                <div class="role">Pack Leader</div>
+                <p>دارك دينو نيكس قائد القطيع؛ صاحب الهيبة والقرار الحاسم في أوقات الخطر والصراع.</p>
+            </div>
         </div>
     </section>
 
     <footer>
         <div class="footer-logo">DINO MOVIE STUDIOS</div>
-        <div class="copyright">&copy; 2026 DINO MOVIE STUDIOS. ALL RIGHTS RESERVED.</div>
+        <div class="copyright">&copy; 2026 DINO MOVIE STUDIOS — ONLY SURVIVE (البقاء فحسب). ALL RIGHTS RESERVED.</div>
     </footer>
 </body>
 </html>
